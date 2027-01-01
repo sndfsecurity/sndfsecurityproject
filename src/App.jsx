@@ -11,7 +11,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Course from "./pages/Course";
-import Team from "./pages/Team";
+
 import Blog from "./pages/Blog";
 
 import Career from "./pages/Career";
@@ -176,7 +176,6 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/team" element={<Team />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/career" element={<Career />} />
           <Route path="/gallery" element={<Gallery />} />
