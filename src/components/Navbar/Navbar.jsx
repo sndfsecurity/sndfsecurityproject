@@ -597,6 +597,17 @@ else if (phone.length !== 10) newErrors.phone = "Enter valid number";
         </Link>
       </li>
 
+ <li>
+        <Link
+          to="/Team"
+          className="nav-link"
+          aria-label="Team"
+          onClick={closeNavbar}
+        >
+          Team
+        </Link>
+      </li>
+
       <li>
         <Link
           to="/career"
