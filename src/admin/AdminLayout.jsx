@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
-import bgImage from "../assets/images/hero.webp";
+import bgImage from "../assets/images/hero1.webp";
 
 export default function AdminLayout() {
 
