@@ -271,13 +271,14 @@ else if (phone.length !== 10) newErrors.phone = "Enter valid number";
 
         <div className="topbar-left-space"></div>
 
-       <div className="scroll-container">
-<div className="scroll-text">
-  👋 Welcome to the Official Website of NDF/SNDF! Explore Our Services and Stay Connected With Us. &nbsp;&nbsp;&nbsp;
-  NDF/SNDF की आधिकारिक वेबसाइट पर आपका स्वागत है! हमारी सेवाओं को जानें और हमसे जुड़े रहें। &nbsp;&nbsp;&nbsp;
-  NDF/SNDF च्या अधिकृत वेबसाइटवर आपले स्वागत आहे! आमच्या सेवा जाणून घ्या आणि आमच्याशी जोडलेले राहा। &nbsp;&nbsp;&nbsp;
-</div>
+<div className="scroll-container">
+  <div className="scroll-text">
+    🎉 Happy New Year 2027! Wishing You Happiness, Success, Peace & Prosperity. Best Wishes from NDF/SNDF! &nbsp;&nbsp;&nbsp;
 
+    🎊 नववर्ष 2027 च्या हार्दिक शुभेच्छा! नवीन वर्ष आपल्या जीवनात आनंद, यश, शांती आणि समृद्धी घेऊन येवो! &nbsp;&nbsp;&nbsp;
+
+    🎉 नववर्ष 2027 की हार्दिक शुभकामनाएँ! यह नया साल आपके जीवन में खुशियाँ, सफलता, शांति और समृद्धि लेकर आए! &nbsp;&nbsp;&nbsp;
+  </div>
 </div>
 
         <div className="d-flex gap-2">
