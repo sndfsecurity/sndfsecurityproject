@@ -47,7 +47,45 @@ import cor38 from "../assets/images/dicc8.webp";
 import cor39 from "../assets/images/dicc9.webp";
 import cor40 from "../assets/images/dicc10.webp";
 
-const departments=["All","NDF","SNDF GUARD","OWL","SPY","DIC"];
+
+import event1 from "../assets/images/events/event1.webp";
+import event2 from "../assets/images/events/event2.webp";
+import event3 from "../assets/images/events/event3.webp";
+import event4 from "../assets/images/events/event4.webp";
+import event5 from "../assets/images/events/event5.webp";
+import event6 from "../assets/images/events/event6.webp";
+import event7 from "../assets/images/events/event7.webp";
+import event8 from "../assets/images/events/event8.webp";
+import event9 from "../assets/images/events/event9.webp";
+import event10 from "../assets/images/events/event10.webp";
+import event11 from "../assets/images/events/event11.webp";
+import event12 from "../assets/images/events/event12.webp";
+import event13 from "../assets/images/events/event13.webp";
+import event14 from "../assets/images/events/event14.webp";
+import event15 from "../assets/images/events/event15.webp";
+import event16 from "../assets/images/events/event16.webp";
+import event17 from "../assets/images/events/event17.webp";
+import event18 from "../assets/images/events/event18.webp";
+import event19 from "../assets/images/events/event19.webp";
+import event20 from "../assets/images/events/event20.webp";
+import event21 from "../assets/images/events/event21.webp";
+import event22 from "../assets/images/events/event22.webp";
+import event23 from "../assets/images/events/event23.webp";
+import event24 from "../assets/images/events/event24.webp";
+import event25 from "../assets/images/events/event25.webp";
+import event26 from "../assets/images/events/event26.webp";
+import event27 from "../assets/images/events/event27.webp";
+import event28 from "../assets/images/events/event28.webp";
+import event29 from "../assets/images/events/event29.webp";
+import event30 from "../assets/images/events/event30.webp";
+import event31 from "../assets/images/events/event31.webp";
+import event32 from "../assets/images/events/event32.webp";
+import event33 from "../assets/images/events/event33.webp";
+
+
+
+
+const departments=["All","EVENTS","SNDF GUARD","OWL","SPY","DIC"];
 
 const allImages=[
 {id:1,src:inv1,category:"SNDF GUARD"},
@@ -93,18 +131,54 @@ const allImages=[
 {id:38,src:cor38,category:"DIC"},
 {id:39,src:cor39,category:"DIC"},
 {id:40,src:cor40,category:"DIC"},
+
+{id: 41, src: event1, category: "EVENTS" },
+{id: 42, src: event2, category: "EVENTS" },
+{id: 43, src: event3, category: "EVENTS" },
+{id: 44, src: event4, category: "EVENTS" },
+{id: 45, src: event5, category: "EVENTS" },
+{id: 46, src: event6, category: "EVENTS" },
+{id: 47, src: event7, category: "EVENTS" },
+{id: 48, src: event8, category: "EVENTS" },
+{id: 49, src: event9, category: "EVENTS" },
+{id: 50, src: event10, category: "EVENTS" },
+{id: 51, src: event11, category: "EVENTS" },
+{id: 52, src: event12, category: "EVENTS" },
+{id: 53, src: event13, category: "EVENTS" },
+{id: 54, src: event14, category: "EVENTS" },
+{id: 55, src: event15, category: "EVENTS" },
+{id: 56, src: event16, category: "EVENTS" },
+{id: 57, src: event17, category: "EVENTS" },
+{id: 58, src: event18, category: "EVENTS" },
+{id: 59, src: event19, category: "EVENTS" },
+{id: 60, src: event20, category: "EVENTS" },
+{id: 61, src: event21, category: "EVENTS" },
+{id: 62, src: event22, category: "EVENTS" },
+{id: 63, src: event23, category: "EVENTS" },
+{id: 64, src: event24, category: "EVENTS" },
+{id: 65, src: event25, category: "EVENTS" },
+{id: 66, src: event26, category: "EVENTS" },
+{id: 67, src: event27, category: "EVENTS" },
+{id: 68, src: event28, category: "EVENTS" },
+{id: 69, src: event29, category: "EVENTS" },
+{id: 70, src: event30, category: "EVENTS" },
+{id: 71, src: event31, category: "EVENTS" },
+{id: 72, src: event32, category: "EVENTS" },
+{id: 73, src: event33, category: "EVENTS" },
+
+
+
 ];
 
-export default function Gallery(){
+export default function Gallery() {
 
-const [activeDept,setActiveDept]=useState("All");
-const [currentIndex,setCurrentIndex]=useState(null);
+  const [activeDept, setActiveDept] = useState("All");
+  const [currentIndex, setCurrentIndex] = useState(null);
 
-const filteredImages=
-activeDept==="All"
-? allImages
-: allImages.filter((img)=>img.category===activeDept).slice(0,10);
-
+  const filteredImages =
+    activeDept === "All"
+      ? allImages
+      : allImages.filter((img) => img.category === activeDept);
 return(
 
  <main>
